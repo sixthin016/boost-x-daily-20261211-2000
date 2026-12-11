@@ -1,0 +1,1 @@
+{"description":"Validates the POSTS.json hand-in for make.fun's Boost X bounty.","engines":{"node":">=22.18"},"license":"MIT","name":"boost-x-daily-20261211-2000","private":true,"scripts":{"test":"sh test_main.sh"},"type":"module","version":"1.0.0"}
